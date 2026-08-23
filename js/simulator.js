@@ -15,6 +15,7 @@ function fmt(n){
   parts.unshift(String(n));
   return (neg?"-":"")+parts.join(",");
 }
+window.fmt=fmt;
 
 function newGame(){
   S={cash:10000,invested:0,rep:50,net:20,infl:10,round:0,artSpent:0,riskTaken:10,
@@ -22,6 +23,7 @@ function newGame(){
      loose:false,weakSuccession:false,edward:false};
 }
 var S=null;
+window.S=null;
 
 function wealth(){return S.cash+S.invested;}
 function liquidity(){
@@ -29,6 +31,7 @@ function liquidity(){
   if(w<=0)return 100;
   return Math.max(0,Math.min(100,S.cash/w*100));
 }
+window.liquidity=liquidity;
 function trackLiquidity(){S.liqSum+=liquidity();S.liqN+=1;}
 
 function add(d){
@@ -41,6 +44,7 @@ function add(d){
   if(d.infl){S.infl=Math.max(0,Math.min(100,S.infl+d.infl));out.push({label:(d.infl>0?"+":"")+d.infl+" تأثير",up:d.infl>0});}
   return out;
 }
+window.add=add;
 
 function resolveEvent(r){
   var w=wealth(),o;
