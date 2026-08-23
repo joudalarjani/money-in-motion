@@ -100,7 +100,7 @@ function buildEuropeMap(id,interactive){
     g.addEventListener("click",activate);
     g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();activate(e);}});
     g.addEventListener("mouseenter",function(ev){
-      showTip("<strong>"+c.name+"</strong><br>"+c.role+(interactive?"<br><em>انقري للتفاصيل</em>":""),ev.clientX,ev.clientY);
+      showTip("<strong>"+c.name+"</strong><br>"+c.role+(interactive?"<br><em>انقر للتفاصيل</em>":""),ev.clientX,ev.clientY);
     });
     g.addEventListener("mouseleave",hideTip);
   });

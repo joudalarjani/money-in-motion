@@ -267,7 +267,7 @@ function endGame(){
     '<p class="end-note" style="border-color:#E07A5F">قارن بنهاية التاريخ الحقيقي: ميديتشي جمعوا المسارات الأربعة لكنهم دفعوا ثمن القروض السيادية والخلافة الضعيفة — انهار البنك عام 1494 بينما عاشت الرعاية قرونًا.</p>'+
     '<div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">'+
     '<button class="btn btn-gold" id="simReplay">إعادة المحاولة</button>'+
-    '<button class="btn btn-outline" id="simCopy">انسخي ملخصك</button>'+
+    '<button class="btn btn-outline" id="simCopy">انسخ ملخصك</button>'+
     "</div></div>";
   requestAnimationFrame(function(){
     Array.prototype.forEach.call(endBox.querySelectorAll(".end-track i"),function(i,idx){
@@ -279,14 +279,14 @@ function endGame(){
     var txt="أدرتُ بنكًا في فلورنسا عام 1397 في تجربة «كيف صنع المال النهضة؟» — نتيجتي: "+a.en+" ("+a.ar+") · العائد "+(a.profitRatio>=0?"+":"")+Math.round(a.profitRatio)+"٪ · متوسط السيولة "+Math.round(a.avgLiq)+"٪ · جرّبها أنت أيضًا!";
     function done(ok){
       var b=document.getElementById("simCopy");
-      b.textContent=ok?"تم النسخ ✓":"انسخي يدويًا من الأسفل";
+      b.textContent=ok?"تم النسخ ✓":"انسخ يدويًا من الأسفل";
       if(!ok){}
-      else{setTimeout(function(){b.textContent="انسخي ملخصك";},2200);}
+      else{setTimeout(function(){b.textContent="انسخ ملخصك";},2200);}
     }
     if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(txt).then(function(){done(true);},function(){done(false);window.prompt("انسخي:",txt);});
+      navigator.clipboard.writeText(txt).then(function(){done(true);},function(){done(false);window.prompt("انسخ:",txt);});
     }else{
-      window.prompt("انسخي:",txt);done(true);
+      window.prompt("انسخ:",txt);done(true);
     }
   });
 }
