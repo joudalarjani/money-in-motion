@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:#0C0805;color:#EAE0C9;font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif;position:relative}
+.bg{position:absolute;inset:0;background:
+  radial-gradient(1000px 700px at 80% 8%,#33200F 0%,transparent 55%),
+  radial-gradient(800px 900px at 8% 95%,#1B130E 0%,transparent 55%),
+  linear-gradient(180deg,#140D08 0%,#0A0603 100%)}
+.frame{position:absolute;inset:26px;border:1.5px solid rgba(184,145,47,.4);border-radius:18px}
+.corner{position:absolute;width:38px;height:38px;border-color:#D4B25E;border-style:solid;z-index:3}
+.c1{top:14px;right:14px;border-width:3.5px 3.5px 0 0;border-radius:0 12px 0 0}
+.c2{top:14px;left:14px;border-width:3.5px 0 0 3.5px;border-radius:12px 0 0 0}
+.c3{bottom:14px;right:14px;border-width:0 3.5px 3.5px 0;border-radius:0 0 12px 0}
+.c4{bottom:14px;left:14px;border-width:0 0 3.5px 3.5px;border-radius:0 0 0 12px}
+
+.glow{position:absolute;top:120px;right:50%;transform:translateX(50%);width:700px;height:700px;
+  background:radial-gradient(circle,rgba(184,145,47,.16) 0%,transparent 65%);}
+
+.wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;text-align:center;padding:88px 64px 54px}
+.kicker{font-size:23px;font-weight:500;color:#B8912F;letter-spacing:.06em;margin-bottom:30px;
+  border:1px solid rgba(184,145,47,.45);border-radius:999px;padding:10px 30px;background:rgba(20,16,12,.6)}
+
+h1{font-family:'Amiri',serif;font-weight:700;font-size:128px;line-height:1.18;color:#FAF5EA;text-shadow:0 8px 40px rgba(0,0,0,.6)}
+h1 .q{color:#E8C96A;background:linear-gradient(115deg,#8a6a1e,#F0DFAC 40%,#B8912F 70%,#E8D9AE);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+
+.hook-sub{font-family:'Amiri',serif;font-size:34px;color:#D8CCB4;line-height:1.75;margin-top:26px;max-width:850px}
+.hook-sub b{color:#EAE0C9}
+.gold-line{width:340px;height:2.5px;background:linear-gradient(90deg,transparent,#D4B25E,transparent);margin:36px auto 40px}
+
+.flow{position:relative;width:900px;height:300px;margin-bottom:42px}
+.flow svg{width:100%;height:100%}
+
+.chain{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;align-items:center;max-width:920px;margin-bottom:auto}
+.chain span{border:1px solid rgba(184,145,47,.55);border-radius:999px;padding:10px 22px;color:#E8D9AE;background:rgba(20,16,12,.65);font-family:'Cormorant Garamond',serif;font-weight:600;font-size:20px;white-space:nowrap}
+.chain i{color:#B8912F;font-style:normal;font-size:19px}
+
+.divider{width:220px;height:1.5px;background:linear-gradient(90deg,transparent,#B8912F,transparent);margin:24px auto 18px}
+.author{font-size:25px;color:#FAF5EA;font-weight:700}
+.author small{display:block;font-size:18px;color:#B8912F;font-family:'Cormorant Garamond',serif;letter-spacing:.12em;font-weight:600;margin-top:4px}
+.url{direction:ltr;font-family:'Cormorant Garamond',serif;font-size:21px;color:#D4B25E;margin-top:12px;letter-spacing:.03em}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="glow"></div>
+<div class="frame"></div>
+<div class="corner c1"></div><div class="corner c2"></div><div class="corner c3"></div><div class="corner c4"></div>
+
+<div class="wrap">
+  <div class="kicker">التاريخ الاقتصادي التفاعلي · MONEY IN MOTION</div>
+
+  <h1>كيف صنع المال<br><span class="q">النهضة؟</span></h1>
+
+  <p class="hook-sub">ليس فنًّا وحده… بل <b>ائتمانٌ وشبكة مصرفية</b><br>امتدت من فلورنسا إلى لندن — قصة بنك ميديتشي بلسان الاقتصاد</p>
+
+  <div class="gold-line"></div>
+
+  <div class="flow">
+    <svg viewBox="0 0 900 300">
+      <g stroke="rgba(184,145,47,.5)" stroke-width="1.8" fill="none" stroke-dasharray="3 7">
+        <path d="M450,160 C540,90 650,72 760,58"/>
+        <path d="M450,160 C540,185 660,200 775,222"/>
+        <path d="M450,160 C360,90 250,70 135,60"/>
+        <path d="M450,160 C365,190 255,210 130,228"/>
+      </g>
+      <circle cx="450" cy="160" r="18" fill="#6D1A36" stroke="#E8C96A" stroke-width="3"/>
+      <circle cx="450" cy="160" r="29" fill="none" stroke="#B8912F" stroke-width="1.2" opacity=".7"/>
+      <text x="450" y="212" text-anchor="middle" font-family="'Amiri',serif" font-weight="700" font-size="27" fill="#E8D9AE">فلورنسا 1397</text>
+      <g font-family="'Cormorant Garamond',serif" font-weight="600" font-size="20">
+        <g><circle cx="760" cy="58" r="6.5" fill="#D4B25E"/><text x="762" y="36" text-anchor="middle" fill="#9A8B74">VENICE</text></g>
+        <g><circle cx="775" cy="222" r="6.5" fill="#D4B25E"/><text x="778" y="260" text-anchor="middle" fill="#9A8B74">ROME</text></g>
+        <g><circle cx="135" cy="60" r="6.5" fill="#D4B25E"/><text x="133" y="38" text-anchor="middle" fill="#9A8B74">LONDON</text></g>
+        <g><circle cx="130" cy="228" r="6.5" fill="#D4B25E"/><text x="127" y="266" text-anchor="middle" fill="#9A8B74">BRUGES</text></g>
+      </g>
+      <circle cx="612" cy="105" r="8" fill="#E8D9AE"/>
+      <circle cx="285" cy="108" r="8" fill="#E8D9AE"/>
+      <circle cx="290" cy="196" r="8" fill="#E8D9AE"/>
+    </svg>
+  </div>
+
+  <div class="chain">
+    <span>Coins</span><i>→</i><span>Deposit</span><i>→</i><span>Credit</span><i>→</i><span>Bill of Exchange</span><i>→</i><span>Capital</span><i>→</i><span>Influence</span>
+  </div>
+
+  <div class="divider"></div>
+  <div class="author">جود عبدالله العرجاني<small>Joud Abdullah Al-Arjani · Economic Visualization × Interactive History</small></div>
+  <div class="url">joudalarjani.github.io/money-in-motion</div>
+</div>
+</body>
+</html>
