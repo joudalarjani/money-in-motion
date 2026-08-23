@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المال في حركة · MONEY IN MOTION — حركة رأس المال عبر دراسة حالة ميديتشي</title>
+<meta name="description" content="مشروع اقتصادي تاريخي تفاعلي: كيف أثّرت المؤسسات المالية والائتمان وتخصيص رأس المال — عبر تجربة بنك ميديتشي 1397–1494 — في التجارة والفن والعلم والنهضة الأوروبية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles2.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232E211A'/%3E%3Ccircle cx='16' cy='8' r='3.4' fill='%23B8912F'/%3E%3Ccircle cx='10' cy='15' r='3.4' fill='%23B8912F'/%3E%3Ccircle cx='22' cy='15' r='3.4' fill='%23B8912F'/%3E%3Ccircle cx='13' cy='22' r='3.4' fill='%23B8912F'/%3E%3Ccircle cx='19' cy='22' r='3.4' fill='%23B8912F'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="brand">
+      <svg viewBox="0 0 32 32" class="brand-mark" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#2E211A"/><circle cx="16" cy="8" r="3.4" fill="#B8912F"/><circle cx="10" cy="15" r="3.4" fill="#B8912F"/><circle cx="22" cy="15" r="3.4" fill="#B8912F"/><circle cx="13" cy="22" r="3.4" fill="#B8912F"/><circle cx="19" cy="22" r="3.4" fill="#B8912F"/></svg>
+      <span class="brand-text">المال في حركة<span class="brand-sub" dir="ltr">MONEY IN MOTION · Medici Case Study</span></span>
+    </a>
+    <nav class="main-nav" aria-label="أقسام المشروع">
+      <a href="#engine">محرك المال</a>
+      <a href="#network">الشبكة</a>
+      <a href="#move">حرّك المال</a>
+      <a href="#credit">أسئلة اقتصادية</a>
+      <a href="#chain">من المال إلى النفوذ</a>
+      <a href="#medici">دراسة الحالة</a>
+      <a href="#sources">المصادر</a>
+    </nav>
+    <button id="menuBtn" class="menu-btn" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div id="mobileMenu" class="mobile-menu" hidden>
+  <nav aria-label="قائمة الجوال">
+    <a href="#engine">محرك المال</a>
+    <a href="#network">الشبكة المالية</a>
+    <a href="#money">كيف يعمل المال</a>
+    <a href="#move">حرّك المال</a>
+    <a href="#simulator">إدارة بنك ميديتشي</a>
+    <a href="#credit">أسئلة اقتصادية</a>
+    <a href="#plague">سوق العمل بعد الطاعون</a>
+    <a href="#chain">من المال إلى النفوذ</a>
+    <a href="#medici">دراسة الحالة</a>
+    <a href="#sources">المصادر</a>
+  </nav>
+</div>
+
+<main>
+
+<!-- ============ HERO: MONEY IN MOTION ============ -->
+<section id="home" class="hero hero-motion">
+  <canvas id="flowCanvas" aria-hidden="true"></canvas>
+  <div class="container hero-inner">
+    <p class="hero-en reveal" dir="ltr">MONEY IN MOTION</p>
+    <h1 class="reveal">المالُ <em>في حركة</em></h1>
+    <p class="hero-sub reveal delay-1">من الذهب إلى الائتمان، ومن الائتمان إلى التجارة، ومن التجارة إلى النفوذ.</p>
+    <p class="hero-case reveal delay-1">دراسة الحالة: بنك ميديتشي · فلورنسا <span dir="ltr">1397–1494</span> <span class="ref">[De Roover 1963]</span></p>
+    <div class="chain-teaser reveal delay-2" dir="ltr" aria-label="سلسلة تحول المال">
+      <span>Coins</span><i>→</i><span>Deposit</span><i>→</i><span>Credit</span><i>→</i><span>Bill of Exchange</span><i>→</i><span>Network</span><i>→</i><span>Capital</span>
+    </div>
+    <div class="hero-cta reveal delay-2">
+      <a href="#move" class="btn btn-gold">حرّك 100 فلورين</a>
+      <a href="#engine" class="btn btn-outline">شاهد محرك المال</a>
+    </div>
+    <div class="author-badge reveal delay-3">
+      <span class="ab-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#14100C" d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12Zm0 2.2c-3.6 0-7.3 1.8-7.3 4.4v2h14.6v-2c0-2.6-3.7-4.4-7.3-4.4Z"/></svg></span>
+      <div class="ab-text">
+        <strong>جود عبدالله العرجاني</strong>
+        <span dir="ltr">Joud Abdullah Al-Arjani</span>
+      </div>
+      <a class="ab-link" href="https://www.linkedin.com/in/joud-al-arjani" target="_blank" rel="noopener" dir="ltr">LinkedIn ↗</a>
+    </div>
+    <p class="hero-note reveal delay-3">هذا المشروع لا يقول إن «ميديتشي صنعوا النهضة»؛ بل يستخدمهم كدراسة حالة لفهم كيف يتقاطع الائتمان وتخصيص رأس المال مع التجارة والسياسة والثقافة والعلم.</p>
+  </div>
+  <a href="#engine" class="scroll-hint" aria-label="انتقل للأسفل"><span></span></a>
+</section>
+
+<!-- ============ MONEY ENGINE ============ -->
+<section id="engine" class="section section-dark engine-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">محرك المال · Money Engine</p>
+      <h2>كيف يتحول المعدن إلى رأس مال؟</h2>
+      <p class="section-sub">ستة تحولات فتحت باب عصر جديد. انقر كل مرحلة لتقرأ الفكرة الاقتصادية في سطر واحد، وتابع نبض دورة رأس المال أسفلها.</p>
+    </div>
+    <div id="engineStepper" class="reveal"></div>
+    <div id="cycleFlow" class="reveal delay-1"></div>
+  </div>
+</section>
+
+<!-- ============ METHOD ============ -->
+<section id="method" class="section section-dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">قبل أن تبدأ</p>
+      <h2>منهجية التحقق</h2>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <h3>تحقق متعدد المصادر</h3>
+        <p>كل معلومة محورية عُرضت هنا قُرنت بمصدرين على الأقل: أدبيات أكاديمية محكّمة أو كتب جامعية، مع أولوية لأعمال التاريخ الاقتصادي مثل دراسة ريموند دي روفير الكلاسيكية عن بنك ميديتشي.</p>
+      </article>
+      <article class="card reveal delay-1">
+        <h3>تصنيف صريح للمعلومات</h3>
+        <p>ستجد شارات تصنيف داخل الصفحة: <span class="badge b-doc">موثَّق</span> لمعلومات ذات مصادر قوية، و<span class="badge b-prob">مرجَّح</span> للتقديرات التاريخية، و<span class="badge b-myth">أسطورة شائعة</span> للمعلومات المنتشرة دون أساس.</p>
+      </article>
+      <article class="card reveal delay-2">
+        <h3>شفافية الأرقام</h3>
+        <p>لا توجد إحصاءات حديثة عن القرن الرابع عشر؛ كل الأرقام تقديرات يعرضها المؤرخون مع تفاوت بينهم. أي نموذج رقمي في هذه الصفحة مُعلَّم بوضوح أنه «توضيحي» وليس قياسًا تاريخيًا.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMELINE ============ -->
+<section id="timeline" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">1347 ← النهضة</p>
+      <h2>الخط الزمني: سلسلة اقتصادية، لا مجرد تواريخ</h2>
+      <p class="section-sub">كل مرحلة هنا مرتبطة بما قبلها وبما بعدها برابط اقتصادي: صدمة ديموغرافية تعيد تسعير العمل، وفائض رأسمالي يبحث عن أدوات أذكى، وأدوات مالية تولّد شبكة عابرة للحدود، والشبكة تُنتج قدرة على توجيه الموارد نحو الفن والعلم.</p>
+    </div>
+    <div class="timeline-app reveal" id="timelineApp">
+      <div class="tl-rail" id="tlRail" role="tablist" aria-label="مراحل الخط الزمني"></div>
+      <div class="tl-stage-wrap">
+        <button class="tl-arrow tl-prev" id="tlPrev" aria-label="المرحلة السابقة">‹</button>
+        <div class="tl-stage" id="tlStage" role="tabpanel"></div>
+        <button class="tl-arrow tl-next" id="tlNext" aria-label="المرحلة التالية">›</button>
+      </div>
+      <p class="tl-hint">تنقّلي بالأسهم ← → على لوحة المفاتيح</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NETWORK MAP ============ -->
+<section id="network" class="section section-dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">التوسع الأوروبي</p>
+      <h2>خريطة الشبكة: فلورنسا كمركز</h2>
+      <p class="section-sub">مرّري المؤشر فوق أي مدينة لعرض دورها في الشبكة. الخريطة تخطيطية توضيحية وليست خريطة جغرافية دقيقة.</p>
+    </div>
+    <div class="reveal">
+      <div id="networkMapInteractive" class="map-frame map-lg" role="img" aria-label="خريطة تفاعلية لمدن شبكة ميديتشي وأدوارها"></div>
+      <div id="mapInfo" class="map-info" aria-live="polite"><p>اختر مدينة من الخريطة…</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MONEY ============ -->
+<section id="money" class="section">
+  <div class="container container-narrow">
+    <div class="section-head reveal">
+      <p class="eyebrow">الفكرة المحورية</p>
+      <h2>كيف يعمل المال عندما لا يكون ذهبًا؟</h2>
+      <p class="section-sub">التحول الحقيقي في عصر ميديتشي لم يكن استبدال الذهب بورقة، بل انتقال الثروة تدريجيًا من كونها «شيئًا يُحمل» إلى كونها «سجلًا ووعدًا وتعهدًا قانونيًا» يمكنه أن يسافر أسرع من أي قافلة.</p>
+    </div>
+
+    <ol class="ladder" id="ladderList">
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">01</span><h3>الذهب والفضة <span dir="ltr" lang="en">Gold / Silver</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>الثروة = معدن ثمين. قيمتها ذاتية، وزنها ثقيل، ونقلها مكلف وخطر. كل صفقة كبيرة تتطلب حركة فيزيائية للمعدن، وهذا يضع سقفًا صلبًا لحجم التجارة وسرعتها.</p></div>
+      </li>
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">02</span><h3>العملات المسكونة <span dir="ltr" lang="en">Coins</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>سكّ المعدن في عملة موحدة الوزن والنقاء يحوّله إلى وسيلة تبادل موثوقة. الفلورين الذهبي الذي ضربته فلورنسا عام 1252 اكتسب ثقة أوروبا لأن محتواه الذهبي ظل مستقرًا قرابة قرن، فصار عملة التسوية الدولية الفعلية <span class="ref">[Goldthwaite 2009]</span>.</p></div>
+      </li>
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">03</span><h3>الودائع <span dir="ltr" lang="en">Deposits</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>بدل حمل الذهب، يودعه التاجر لدى مصرفٍ يقيده في دفاتره. المال الآن «رصيد في سجل». ودائع «آ ديكريتسيوني» غير المشروطة كانت وقود الإقراض لدى بنك ميديتشي، وقدّمت له البابوية ودائع ضريبية مستقرة عبر فرع روما <span class="ref">[De Roover 1963]</span>.</p></div>
+      </li>
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">04</span><h3>الائتمان <span dir="ltr" lang="en">Credit</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>البنك لا يحتاج أن يُخرج ذهبًا ليقرض؛ يكفي أن يضيف رصيدًا لدفتر المقترض. الائتمان يفصل «قدرة الشراء» عن «وجود المعدن»، فيتضاعف الاستخدام الاقتصادي لنفس كمية الذهب الفعلية.</p></div>
+      </li>
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">05</span><h3>الكمبيالات <span dir="ltr" lang="en">Bills of Exchange</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>وثيقة يقبلها مصرفي في مدينة ويُسدد لمراسله في أخرى بعد «مدة استحقاق» تختلف بحسب الطريق. تؤدي وظيفتين معًا: تحويل أموال دون نقل معدن، وإقراض قصير الأمد — والربح يتحقق عبر هامش سعر الصرف، متجاوزًا حرمان الكنيسة من الربا <span class="ref">[De Roover 1963; Spufford 1986]</span>. نشأت هذه الأداة في ممارسات التجار الإيطاليين منذ القرن الثالث عشر — أي قبل ميديتشي.</p></div>
+      </li>
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">06</span><h3>الشبكات المصرفية <span dir="ltr" lang="en">Banking Networks</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>الكمبيالة تحتاج طرفًا موثوقًا في المدينة الأخرى. هنا تكمن عبقرية ميديتشي التنظيمية: فروع ملكية جزئية بشركاء محليين، ومحاسبة مركزية تُدقق سنويًا من فلورنسا، وشبكة مراسلات منتظمة — ما يشبه الحوكمة متعددة الجنسيات قبل دولتها <span class="ref">[De Roover 1963]</span>.</p></div>
+      </li>
+      <li class="ladder-node reveal">
+        <div class="ladder-head"><span class="ladder-num" dir="ltr">07</span><h3>تخصيص رأس المال <span dir="ltr" lang="en">Capital Allocation</span></h3><span class="toggle-ind" aria-hidden="true"></span></div>
+        <div class="ladder-body"><p>حين يصبح المال قابلًا للتحرك والتجميع، تنشأ مسؤولية جديدة: إلى أين يُوجه؟ تجارة؟ قروض حكام؟ مبانٍ عامة؟ لوحات وتماثيل؟ جودة هذا التخصيص هي ما حوّل ثروة ميديتشي من ميزانية عائلية إلى قوة صناعة حقبة.</p></div>
+      </li>
+    </ol>
+
+    <aside class="callout callout-correct reveal" role="note">
+      <h3>تصحيح مهم: ميديتشي لم يخترعوا «النقود الورقية»</h3>
+      <p>لم يكن هناك نقود ورقية متداولة في أوروبا زمن ميديتشي. الحكومة الأولى في أوروبا أصدرت أوراقًا نقدية عام <strong dir="ltr">1661</strong> (بنك ستوكهولم في السويد) — بعد أكثر من قرنين من تأسيس البنك — بينما سبقت الصين أوروبا بقرون في النقود الورقية الحكومية. ما حدث في فلورنسا كان أعمق من «ورقة»: تحوّل في <em>الأدوات</em> — ودائع مقيدة في دفاتر، وكمبيالات، ودفاتر مزدوجة القيد (منتشرة بين تجار إيطاليا منذ أواخر القرن الثالث عشر، ونظّمها لوكا باتشولي في كتابه عام 1494). الثروة صارت تستطيع السفر كسجلّ، لا كوزن.</p>
+    </aside>
+
+    <div class="mini-compare reveal">
+      <h3>فرّق بين الأدوات: كمبيالة ≠ سند دين ≠ صك</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">الأداة</th><th scope="col">ما هي؟</th><th scope="col">من يصدرها؟</th><th scope="col">وظيفتها في عصرها</th></tr></thead>
+          <tbody>
+            <tr><td><strong>كمبيالة</strong> <span dir="ltr" lang="en">Bill of Exchange</span></td><td>أمر دفع بين مصرفيين في مدينتين وعملتين، يُسدَّد بعد أجل محدد</td><td>تجار ومصرفيون (خاص)</td><td>تحويل أموال + ائتمان تجاري قصير الأمد دون نقل معدن</td></tr>
+            <tr><td><strong>دين المونتي العام</strong> <span dir="ltr" lang="en">Monte / Public Debt</span></td><td>دين مدن-دولة موحد، بدائل سنوية أو مؤبد، يتداول في السوق الثانوية</td><td>الجهة السياسية (مثل مونتي كوموني في فلورنسا)</td><td>تمويل الحروب والإدارة؛ ادخار المواطنين في دين الدولة</td></tr>
+            <tr><td><strong>صكوك/شهادات الدين الحديثة</strong></td><td>سندات موحدة الشروط قابلة للتداول واسع النطاق</td><td>حكومات وشركات حديثة</td><td>مفهوم تطور لاحقًا بكثير؛ لا يجوز إسقاطه على القرن الخامس عشر كما هو</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="foot-note">ملاحظة منهجية: بعض الأدبيات تذكر أدوات مشابهة منطقيًا في العالم الإسلامي (الصفتجة والحوالة) قبل أوروبا؛ العلاقة التاريخية الدقيقة بينها وبين الكمبيالات محل بحث مستمر ولا تُختزل في «نقل مباشر».</p>
+    </div>
+
+    <figure class="chart-block reveal">
+      <figcaption>خط زمني لأدوات التمويل — انتبهي: «النقود الورقية الحكومية» تأتي بعد قرون</figcaption>
+      <div id="instrumentsTimeline"></div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ SIMULATOR ============ -->
+<!-- ============ MOVE THE MONEY ============ -->
+<section id="move" class="section move-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">التجربة الرئيسية · Move the Money</p>
+      <h2>في يدك 100 فلورين</h2>
+      <p class="section-sub">اختر مسارًا لرأس المال وشاهده يتحرك أمامك: أين يذهب، وما المخاطرة، وكم يستغرق، وماذا يعود؟ الاحتمالات معروضة بصراحة — تقديرات تعليمية لفهم الآلية لا أرقامًا تاريخية.</p>
+    </div>
+    <div id="moveApp" class="reveal"></div>
+  </div>
+</section>
+
+<section id="simulator" class="section section-dark simulator-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">تجربة تفاعلية</p>
+      <h2>هل تستطيعين إدارة بنك ميديتشي؟</h2>
+      <p class="section-sub">أصبحتِ مديرة بنكٍ في فلورنسا عام 1397. أمامك رأس مال محدود وثمانية قرارات مصيرية. كل قرار يوازن بين العائد والمخاطر والسيولة والسمعة والشبكة والأثر طويل المدى — تمامًا كما فعل التاريخ، لكن القرار الآن بيدك.</p>
+    </div>
+    <div class="sim-shell reveal">
+      <div id="simStart" class="sim-start">
+        <div class="sim-seal" aria-hidden="true"><span dir="ltr">BANCO MEDICEO · FLORENTIA · MCCCXCVII</span></div>
+        <p>رأس المال الافتتاحي: <strong dir="ltr">10,000</strong> فلورين · ثمانية قرارات · أحداث مفاجئة</p>
+        <button class="btn btn-gold" id="simStartBtn">افتحي أبواب البنك</button>
+        <p class="foot-note">محاكاة تعليمية مبسطة بأرقام افتراضية لبيان المنطق الاقتصادي — وليست نمذجة تاريخية دقيقة.</p>
+      </div>
+      <div id="simGame" hidden>
+        <div class="sim-metrics" id="simMetrics"></div>
+        <div class="sim-round-bar"><span id="simRoundLabel"></span><div class="sim-round-track"><i id="simRoundFill"></i></div></div>
+        <div id="simStage"></div>
+      </div>
+      <div id="simEnd" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CREDIT COUNTERFACTUAL ============ -->
+<section id="credit" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">تجربة ثانية · سيناريو مضاد</p>
+      <h2>لو لم يوجد الائتمان</h2>
+      <p class="section-sub">تخيّلي أن التاجر ملزم بنقل الذهب فعليًا في كل عملية. حرّكي المؤشرات وشاهدي كيف يتصاعد الفارق: النموذج توضيحي بالكامل، ومعاملاته معروضة أمامك بشفافية.</p>
+    </div>
+    <div class="cf-shell reveal">
+      <div class="cf-controls">
+        <label>حجم الصفقة الواحدة <output id="cfValOut" dir="ltr">5,000</output> فلورين
+          <input type="range" id="cfValue" min="1000" max="20000" step="500" value="5000">
+        </label>
+        <label>المسافة بين المدينتين <output id="cfDistOut" dir="ltr">1,500</output> كم
+          <input type="range" id="cfDist" min="300" max="3000" step="50" value="1500">
+        </label>
+        <label>عمليات سنويًا <output id="cfTripsOut" dir="ltr">4</output>
+          <input type="range" id="cfTrips" min="1" max="12" step="1" value="4">
+        </label>
+        <details class="cf-assumptions">
+          <summary>افتراضات النموذج (معروضة بشفافية)</summary>
+          <ul>
+            <li>السيناريو A (ذهب فيزيائي): رسوم حراسة ≈ 2٪ + 4فلورين لكل 1000كم؛ احتمال سرقة كاملة للحمولة ≈ 1٪ + 2٪ لكل 1000كم؛ رأس مال مجمّد خلال رحلة الذهاب والإياب (قافلة ≈ 30كم/يوم) بتكلفة فرصة 0.025٪ يوميًا.</li>
+            <li>السيناريو B (كمبيالات): عمولة وهامش صرف ضمني إجمالي ≈ 4٪ (وهي ليست مجانية — هامش الصرف كان يعادل فوائد مقنّعة)، وتجميد أقل (زمن البريد والتسوية فقط)، وتأمين رمزي.</li>
+            <li>الأرقام ترتيبات حجم واقعية الاتجاه، وليست قياسات تاريخية مقاسة.</li>
+          </ul>
+        </details>
+      </div>
+      <div class="cf-results">
+        <div class="cf-cols" id="cfCols">
+          <div class="cf-col cf-a">
+            <h3>السيناريو A · ذهب فيزيائي</h3>
+            <div class="cf-bars" id="cfBarsA"></div>
+            <p class="cf-worst" id="cfWorstA"></p>
+          </div>
+          <div class="cf-col cf-b">
+            <h3>السيناريو B · ائتمان وكمبيالات</h3>
+            <div class="cf-bars" id="cfBarsB"></div>
+            <p class="cf-worst" id="cfWorstB"></p>
+          </div>
+        </div>
+        <p class="cf-verdict" id="cfVerdict" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="qual-table reveal">
+      <h3>المقارنة النوعية</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">البُعد</th><th scope="col">ذهب فيزيائي</th><th scope="col">ائتمان وكمبيالات</th></tr></thead>
+          <tbody>
+            <tr><td>تكلفة النقل</td><td>ترتفع خطيًا مع المسافة والحجم (حراسة، قافلة، سفن)</td><td>تكلفة ورق وحبر وبريد + هامش صرف</td></tr>
+            <tr><td>مخاطر السرقة</td><td>خطر كلي: حمولة كاملة قد تضيع مرة واحدة</td><td>محدود: خسارة قيمة الوثيقة لا رأس المال نفسه</td></tr>
+            <tr><td>سرعة التجارة</td><td>أسابيع إلى شهور لكل عملية</td><td>أيام إلى أسابيع (زمن بريد)</td></tr>
+            <tr><td>السيولة</td><td>رأس مال مجمّد في الطريق باستمرار</td><td>رأس المال يعمل في مكان واحد بينما «يمثله» وثيقة في مكان آخر</td></tr>
+            <tr><td>القدرة على التوسع</td><td>سقف فيزيائي: كل توسع = ذهب أكثر على الطريق</td><td>توسع شبه بلا حدود نسبية عبر شبكة المراسلين</td></tr>
+            <tr><td>رأس المال المطلوب</td><td>يحتاج رأس مال يعادل قيمة كل عملية قائمة</td><td>يحتاج جزءًا صغيرًا يعمل كضمان وسيولة تشغيلية</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLACK DEATH ============ -->
+<section id="plague" class="section section-plague">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">1347 وما بعدها</p>
+      <h2>كيف غيّر وباءٌ واحد اقتصاد أوروبا؟</h2>
+      <p class="section-sub">وصل الموت الأسود إلى مسينة صقلية أواخر 1347 عبر سفن جنوية قادمة من البحر الأسود، ثم اجتاح القارة حتى 1351. التقديرات الأوسع انتشارًا تشير إلى وفاة ما بين ثلث وثلثي سكان أوروبا. لكن الأثر الاقتصادي لم يكن خطًا مستقيمًا بسيطًا.</p>
+    </div>
+
+    <div class="chain-pills reveal" aria-label="سلسلة الأثر الاقتصادي للطاعون">
+      <span class="pill">السكان ↓</span><span class="pill-arrow">←</span>
+      <span class="pill">عرض العمالة ↓</span><span class="pill-arrow">←</span>
+      <span class="pill">ندرة العمل ↑</span><span class="pill-arrow">←</span>
+      <span class="pill">الأجور ↑ (لكن متأخر)</span><span class="pill-arrow">←</span>
+      <span class="pill">قوة التفاوض للعمال ↑</span><span class="pill-arrow">←</span>
+      <span class="pill">إعادة تشكيل الهيكل الاقتصادي</span>
+    </div>
+
+    <div id="plagueChain" class="reveal" aria-label="رسم متحرك لسلسلة السببية من الوباء إلى الأجور"></div>
+
+    <div class="grid-2 reveal">
+      <article class="card card-flat">
+        <h3>لماذا «متأخر»؟ التصحيح الأهم</h3>
+        <p>المفارقة التي تُغفل غالبًا: <strong>الأجور الحقيقية لم تقفز فور الطاعون</strong>. أعقب الوباء تضخم استمر نحو ربع قرن بلع مكاسب الأجر الاسمي، بينما حاولت السلطات تثبيت الأجور عند مستويات ما قبل الوباء (مرسوم 1349 وقانون العمال الإنجليزي 1351 مثالًا). الأجور الحقيقية ارتفعت بقوة تقريبًا من سبعينيات القرن الرابع عشر حتى منتصف القرن الخامس عشر — «العصر الذهبي للعامل» — حيث تضاعفت في كثير من المدن الأوروبية وفق سلسلة أجور مدنية أجراها Şevket Pamuk اعتمادًا على عمل Robert Allen، ثم بدأت تتراجع مع تعافي السكان وصعود الأسعار <span class="ref">[Pamuk 2007; Allen 2001; Munro]</span>.</p>
+      </article>
+      <article class="card card-flat">
+        <h3>انقلاب في أسعار عوامل الإنتاج</h3>
+        <p>الندرة رفعت عائد العمل وخفضت عائد الأرض: انخفضت إيجارات الأراضي بشكل حاد بعد الوباء (تقديرات حول 40٪ في إنجلترا بحلول 1400 وفق Gregory Clark)، فانتقل التوازن من مالك الأرض إلى من يمتلك يدين عاملتين. وفي المقابل شرقت مؤسسات شرق أوروبا في تقييد حركة الفلاحين — طريق مختلف كليًا نحو «الإقطاعية الثانية» <span class="ref">[Clark; Pamuk 2007]</span>.</p>
+      </article>
+    </div>
+
+    <figure class="chart-block reveal">
+      <figcaption>مؤشرات توضيحية 1300–1500 (1300 = 100): سلسلة مبنية على أنماط أدبيات التاريخ الاقتصادي — <strong>بيانات تقديرية وليست قياسات حديثة</strong></figcaption>
+      <div id="plagueChart"></div>
+      <div class="chart-legend" id="plagueLegend"></div>
+    </figure>
+
+    <div class="grid-3 reveal">
+      <article class="card card-mini"><h4>إنجلترا وغرب أوروبا</h4><p>أجور حقيقية صاعدة لعقود، وضغط مستمر على قوانين تثبيت الأجور التي فقدت فعليتها تدريجيًا مع ندرة العمالة.</p></article>
+      <article class="card card-mini"><h4>إيطاليا الحضرية</h4><p>أجور حضرية أعلى وتحوّل زراعي نحو الرعي والمحاصيل الأعلى قيمة، مع تركّز ملكيات عبر المواريث — وفائض ثروات انتقل إلى الوصايا الخيرية والعمارة.</p></article>
+      <article class="card card-mini"><h4>شرق أوروبا (النهر الإلب)</h4><p>استجابة مؤسسية معاكسة: تقييد الفلاحين وإعادة الإقطاعية — تذكير بأن النتائج تتوقف على المؤسسات لا على الوباء وحده.</p></article>
+    </div>
+
+    <aside class="callout callout-link reveal">
+      <h3>ما علاقة هذا بميديتشي؟</h3>
+      <p>الوباء أفرغ مدنًا وأثري بالمواريث، وغيّر أنماط الطلب نحو الكماليات، وأعاد توزيع الثروة داخل النخب. جيل لاحق من تجار فلورنسا — ومنهم ميديتشي — وجد أمامه فائض رأسماليًا يبحث عن أدوات أعلى كفاءة من تخزين الذهب: فظهرت ودائع، وائتمان، وشبكة، ثم رعاية. الطاعون لم يصنع بنك ميديتشي، لكنه أعاد تسعير كل شيء تقريبًا.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ CHAIN ============ -->
+<section id="chain" class="section section-dark">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">From Money to Influence</p>
+      <h2>من المال إلى النفوذ: مسار، لا معادلة سحرية</h2>
+      <p class="section-sub">انقر أي مرحلة على المسار لتقرأ دورها الاقتصادي في سطر.</p>
+    </div>
+    <div id="influencePath" class="reveal"></div>
+    <div class="flow-diagram reveal" id="chainFlow"></div>
+    <aside class="callout callout-warn reveal">
+      <h3>تنبيه منهجي ضروري</h3>
+      <p>هذه السلسلة ليست تفسيرًا وحيدًا للنهضة. النهضة سبقت هيمنة ميديتشي في جذورها الإنسانية منذ القرنين الثالث عشر والرابع عشر، وازدهرت في البندقية وروما وأوربينو وميلانو ونابولي أيضًا. عوامل أخرى كانت فاعلة بالتوازي: اختراع الطباعة في أربعينيات القرن الخامس عشر، هجرة علماء بيزنطة بعد 1453، رعاية البلاطات والكنيسة، نظام النقابات الفلورنسية، والتنافس بين مدن-الدول. ميديتشي أحد أهم فاعليها الاقتصاديين — ليس صانعها الوحيد.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ MEDICI CASE STUDIES ============ -->
+<section id="medici" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Medici كدراسة حالة</p>
+      <h2>ثلاثة أجيال، ثلاث استراتيجيات لرأس المال</h2>
+    </div>
+    <div class="people-grid">
+
+      <article class="person-card reveal">
+        <header><span class="pc-years" dir="ltr">1360–1429</span><h3>Giovanni di Bicci</h3><p class="pc-role">المؤسِّس · مصرفي محافظ</p></header>
+        <dl class="pc-facts">
+          <div><dt>الدور الاقتصادي</dt><dd>تاجر صرف وغزل سابق، أسس البنك 1397 ونقله إلى فلورنسا، وخدم كوكيل مالي للبابوية عبر فرع روما.</dd></div>
+          <div><dt>القرارات المالية</dt><dd>سيولة مرتفعة، ائتمان متحفظ، تجنب القروض السيادية الكبيرة، تركيز على عمولات الصرف والودائع المستقرة.</dd></div>
+          <div><dt>العلاقات السياسية</dt><dd>شراكة مالية مع الكوريا البابوية أكثر منها سياسة علنية؛ نفور مقصود من الأضواء.</dd></div>
+          <div><dt>إدارة رأس المال</dt><dd>ترك لابنه كوزيمو ما قُدِّر بنحو 180,000 فلورين بين بنوك وأراضٍ — قاعدة تمويل جيل كامل [De Roover].</dd></div>
+          <div><dt>الرعاية الثقافية</dt><dd>محدودة نسبيًا: صرح عائلي في سان لورينزو (الساكريستيا القديمة بتصميم برونليسكي 1422–1428).</dd></div>
+          <div><dt>الأثر طويل المدى</dt><dd>أثبت النموذج: ودائع بابوية + شبكة صرف + حوكمة محافظة = مؤسسة تدوم.</dd></div>
+        </dl>
+      </article>
+
+      <article class="person-card person-hero reveal delay-1">
+        <header><span class="pc-years" dir="ltr">1389–1464</span><h3>Cosimo il Vecchio</h3><p class="pc-role">البنّاء · رجل الدولة المصرفي</p></header>
+        <dl class="pc-facts">
+          <div><dt>الدور الاقتصادي</dt><dd>قاد البنك إلى ذروته (~10 فروع) وحكم فلورنسا فعليًا من 1434 دون مناصب استثنائية غالبًا — نفوذ عبر الائتمان والشبكات.</dd></div>
+          <div><dt>القرارات المالية</dt><dd>توسع جغرافي مدروس، إقراض سياسي محسوب (بما فيه تمويل مجلس فيرارا–فلورنسا 1439 بقرض كبير للبابا يوجينيوس الرابع)، واستخدام الدين أداة ولاء.</dd></div>
+          <div><dt>العلاقات السياسية</dt><dd>نفي 1433 ثم عودة 1434؛ لقب «وال الوطن» بقرار علني 1465 — رأس المال يتحول شرعية سياسية.</dd></div>
+          <div><dt>إدارة رأس المال</dt><dd>توازن بين عوائد الصرف وتدفقات روما؛ يُنقل عنه أنه كان يخصص جزءًا من أرباح «المحرَّمة» للأعمال الدينية («دفتر حساب مع الله» كما تذكر روايات معاصريه — حكاية لا سجل محاسبي).</dd></div>
+          <div><dt>الرعاية الثقافية</dt><dd>تبرّع موثق بـ40,000 فلورين لإعادة إعمار سان لورينزو 1442؛ رعاية برونليسكي ودوناتيلو وميكيلوتزو (قصر ميديتشي 1444)، ومارسيليو فيتشينو وحلقة كارجي الفلسفية؛ جمع مكتبة عائلية.</dd></div>
+          <div><dt>الأثر طويل المدى</dt><dd>صاغ المعادلة: ائتمان → نفوذ → رعاية. وقبره نفسه صار ساحة صراع رمزي: نُصب لقب «وال الوطن» وأزيح وأعيد ثلاث مرات مع تقلب الثورة والسلطة.</dd></div>
+        </dl>
+      </article>
+
+      <article class="person-card reveal delay-2">
+        <header><span class="pc-years" dir="ltr">1449–1492</span><h3>Lorenzo il Magnifico</h3><p class="pc-role">الراعي · وارث بنكٍ يتآكل</p></header>
+        <dl class="pc-facts">
+          <div><dt>الدور الاقتصادي</dt><dd>شخصية سياسية وثقافية كبرى، لكن تحت إدارته تقلّص البنك: خسائر ليون، سوء إدارة بروج، إغلاق لندن منذ الخمسينيات.</dd></div>
+          <div><dt>القرارات المالية</dt><dd>استنزاف رأس مال البنك لصالح السياسة والدبلوماسية والرعاية؛ قروض متواضعة العائد للحواكم؛ ميزانيات رعاية من كيس العائلة لا من أرباح الفروع.</dd></div>
+          <div><dt>العلاقات السياسية</dt><dd>نجا من مؤامرة باتزي 1478 التي قتل شقيقه جوليانو بدعم ضمني من البابا سيكتوس الرابع، ثم شخصيًا فاوض نابولي وأوقف الحرب — دبلوماسية رأس المال والعلاقات.</dd></div>
+          <div><dt>إدارة رأس المال</dt><dd>تحويل الثروة من «مؤسسة منتجة» إلى «قوة نفوذ» — عائد اجتماعي وسياسي عالٍ، عائد مالي متراجع.</dd></div>
+          <div><dt>الرعاية الثقافية</dt><dd>حلقة بوتيتشيلي وبوليتشانو وبييكو ديلا ميراندولا؛ حديقة سان ماركو للنحت بإشراف بيرتولدو دي جيوفاني — فيها تشكّل مراهق اسمه ميكيلانجيلو.</dd></div>
+          <div><dt>الأثر طويل المدى</dt><dd>مات 1492؛ خلال عامين هبط البنك وهاجرت العائلة (1494) واستُولي على أموالها. الرعاية صمدت أطول من البنك الذي موّلها — درس في استدامة النموذج المالي.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ART AS INVESTMENT ============ -->
+<section id="art" class="section section-art">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">الفن والعلم</p>
+      <h2>هل كان الفن إنفاقًا أم استثمارًا؟</h2>
+      <p class="section-sub">الإجابة الاقتصادية الأدق: لم يكن «استثمارًا ماليًا» يُقاس بعائد نقدي مباشر — لوحات ذلك الزمان لم تُبع بسعر اليوم — لكنه لم يكن ترفًا بلا حساب. كان تخصيصًا لرأس المال في أوعية تعيد عوائد من نوع مختلف تمامًا.</p>
+    </div>
+    <div class="returns-duo reveal">
+      <div class="ret-col ret-fin">
+        <h3>Financial Return <span>العائد المالي المباشر</span></h3>
+        <ul>
+          <li>محدود غالبًا: اللوحة والنقش لا يولدان ريًا نقديًا</li>
+          <li>بعض المشاريع العامة لها مردود اقتصادي غير مباشر (بنية عمرانية، سمعة المدينة)</li>
+          <li>التكلفة الفرصة حقيقية: كل فلورين في الرخام لا يقرض تجارًا</li>
+        </ul>
+      </div>
+      <div class="ret-col ret-soc">
+        <h3>Social / Political / Cultural Return</h3>
+        <ul>
+          <li><strong>Reputation:</strong> الرعاية اشترت مكانة لا تشتريها الأموال وحدها</li>
+          <li><strong>Political Capital:</strong> الكنيسة المموّلة والقصر المهيب رسائل سلطة مشروعة</li>
+          <li><strong>Cultural Capital:</strong> ارتباط اسم العائلة بالعلم والجمال يخلق أصلًا رمزيًا يدوم أجيالًا</li>
+          <li><strong>Network Effects:</strong> الفنانون والعلماء والبلاطات يجتمعون حول الراعي فتتضاعف علاقاته</li>
+          <li><strong>Legacy:</strong> «نجوم ميديتشي» في سماء 1610 — عائد اسم بعد قرنين من تأسيس البنك</li>
+        </ul>
+      </div>
+    </div>
+    <figure class="chart-block reveal">
+      <figcaption>خريطة تخصيص رأس المال — سماكة الأسهم تمثيلية توضح نوع التدفقات لا حجمها الدقيق (الأرقام المحاسبية الكاملة غير متوفرة)</figcaption>
+      <div id="allocationFlow"></div>
+    </figure>
+    <aside class="callout reveal">
+      <h3>الاستثمار الأخير: عقد 1737</h3>
+      <p>آخر أفراد السطر الأكبر، آنا ماريا لويزا، وقّعت «ميثاق العائلة» (Patto di Famiglia) مانعةً مجموعة الفنون الضخمة من مغادرة فلورنسا أبداً مقابل تسليمها للدولة. رأس المال الثقافي تجاوز عمر رأس المال المالي بعقود — وهو أندر أنواع العوائد: لا يُنفى ولا يُسرق بسهولة.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ FIGURES ============ -->
+<section id="figures" class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">بعد التحقق</p>
+      <h2>الشخصيات المرتبطة بميديتشي — كما تقول المصادر</h2>
+      <p class="section-sub">لا نصف هنا «رعاية ميديتشي» إلا حيث وثائقها. بعض العلاقات أشهر مما هي موثقة، وبعضها أعقد مما يبدو.</p>
+    </div>
+    <div class="figs-grid">
+
+      <article class="fig-card reveal">
+        <div class="fig-top"><h3>Michelangelo</h3><span class="badge b-doc">موثَّق</span></div>
+        <dl>
+          <div><dt>ما العلاقة؟</dt><dd>أُخذ إلى بيت ميديتشي مراهقًا (~1489–1492) ضمن حاشية لورنتسو: مائدة العائلة وأجر شهري وحديقة سان ماركو للنحت (رواية كوندِيفي، تلميذ ميكيلانجيلو، 1553).</dd></div>
+          <div><dt>نوع الدعم؟</dt><dd>رعاية مباشرة في التكوين ثم تكليفات ضخمة من بابوين ميديتشي: ليو العاشر وكليمنت السابع — الساكريستيا الجديدة (قبور ميديتشي) والمكتبة اللورنتسية.</dd></div>
+          <div><dt>تصحيح مهم</dt><dd>«داود» (1501–1504) وسقف الكابيلا السيستينا رعايتهما ليستا ميديتشيتين: الأولى جمهورية فلورنسا، والثانية البابا يوليوس الثاني.</dd></div>
+          <div><dt>الأثر</dt><dd>أعمال ميديتشي الكبرى صارت معالم العمارة والنحت الغربي — عائد رمزي هائل لاسم العائلة.</dd></div>
+        </dl>
+      </article>
+
+      <article class="fig-card reveal delay-1">
+        <div class="fig-top"><h3>Galileo Galilei</h3><span class="badge b-doc">موثَّق بالكامل</span></div>
+        <dl>
+          <div><dt>ما العلاقة؟</dt><dd>معلّم سابق لكوزيمو الثاني، كرّس «رسول النجوم» (1610) له، وسمّى أقمار المشتري الأربعة «النجوم الميديتشية» تكريمًا للدوق وإخوته الأربعة.</dd></div>
+          <div><dt>نوع الدعم؟</dt><dd>تعيين رسمي يوليو 1610: «رئيس الرياضياتيين» بجامعة بيزا وفيلسوف ورياضي البلاط، براتب 1000 سكودي سنويًا وبلا التزام تدريس — عقد نجوم بمعايير عصره.</dd></div>
+          <div><dt>الأثر</dt><dd>أقدم مثال حديث على «تمويل العلم بمنطق السمعة»: العائلة اشترت ارتباط أسمائها بالسماء نفسها، والعالم اشترى حرمة البحث والوقت.</dd></div>
+        </dl>
+      </article>
+
+      <article class="fig-card reveal delay-2">
+        <div class="fig-top"><h3>Niccolò Machiavelli</h3><span class="badge b-prob">علاقة أعقد من «الرعاية»</span></div>
+        <dl>
+          <div><dt>ما العلاقة؟</dt><dd>خدم الجمهورية الفلورنسية (1498–1512) — أي النظام الذي أطاحت به ميديتشي؛ عُزل وعُذب بعد عودة العائلة 1512. كتب «الأمير» (1513) وأهداه للورنتسو الثاني حفيد il Magnifico طلبًا لاستعادة حسن نظر العائلة.</dd></div>
+          <div><dt>نوع الدعم؟</dt><dd>لا رعاية فنية؛ لاحقًا تكليف مأجور من الكاردينال جوليو دي ميديتشي (لاحقًا البابا كليمنت السابع) بكتابة «تواريخ فلورنسا» ~1520.</dd></div>
+          <div><dt>الأثر</dt><dd>مثال مقلوب مثير: خصم مؤسسي تحول متضرعًا للنفوذ المالي-السياسي نفسه الذي قاومه — الاقتصاد السياسي بلا تجميل.</dd></div>
+        </dl>
+      </article>
+
+      <article class="fig-card reveal delay-3">
+        <div class="fig-top"><h3>Leonardo da Vinci</h3><span class="badge b-prob">غير مباشرة</span></div>
+        <dl>
+          <div><dt>ما العلاقة؟</dt><dd>تشكّل في ورشة فيروكيو المقربة من ميديتشي؛ ويذكر «الأنونيمو غاديانو» (~1540) أن الشاب ليوناردو تلقى إعانة من لورنتسو وعمل في حديقة سان ماركو، وأن لورنتسو أرسله 1482 إلى ميلانو في مهمة دبلوماسية يقدّم فيها «ليرة فضية» فريدة إلى لودوفيكو سفورزا.</dd></div>
+          <div><dt>نوع الدعم؟</dt><dd>دعم مبكر متقطع ومهمة تمهيدية — لكن لا رعاية مباشرة مستدامة موثقة؛ رعاة مسيرته الرئيسيون سفورزا ثم تشيزري بورجا ثم التاج الفرنسي.</dd></div>
+          <div><dt>الأثر</dt><dd>حكاية توضح حدود «أسطورة الرعاية الشاملة»: حتى أشهر أسماء النهضة كانت علاقاتها بميديتشي أرقّ وأكثر تعقيدًا مما يُشاع.</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <figure class="chart-block reveal">
+      <figcaption>شبكة الشخصيات والمؤسسات — مرري المؤشر فوق أي عقدة؛ أنواع الخطوط تميز بين الرعاية الموثقة والغير مباشرة والعلاقات المؤسسية</figcaption>
+      <div id="figuresGraph"></div>
+      <div class="chart-legend">
+        <span><i class="lg lg-doc"></i> رعاية/علاقة موثقة</span>
+        <span><i class="lg lg-part"></i> غير مباشرة/جزئية</span>
+        <span><i class="lg lg-inst"></i> علاقة مؤسسية (بابوية/دولة/مبانٍ)</span>
+        <span><i class="lg lg-adv"></i> خصومة ثم تقرب</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ POWER ============ -->
+<section id="power" class="section section-power">
+  <div class="container container-narrow">
+    <div class="section-head reveal">
+      <p class="eyebrow">الوجه الآخر</p>
+      <h2>بين النفوذ والثروة</h2>
+    </div>
+    <div class="power-body reveal">
+      <p>قصة ميديتشي ليست قصة نجاح فقط. الثروة المصرفية تحولت إلى احتكار فعلي للسلطة: منذ 1434 حكمت العائلة فلورنسا من خلف واجهات جمهورية، وحوّلت القرض والوديعة أدوات ولاء وضغط. حين يملك مصرفيًّا واحدًا شريان تمويل المدينة والبابوية معًا، يصبح الفرق بين «خدمة الاقتصاد» و«امتلاك السياسة» رقيقًا جدًا.</p>
+      <p>وكانت المخاطر مزدوجة — على المجتمع وعلى الرأسمال نفسه: سبق أن انهارت بيتا باردّي وبيروتزي في أربعينيات القرن الرابع عشر بسبب قروض سيادية للملك إدوارد الثالث، ثم كرر فرع بروج الخطأ نفسه مع إدوارد الرابع، فخسر البنك مبالغ كبيرة ساهمت في انهياره النهائي 1494. رأس المال حين يختلط بالسلطة يكسب نفوذًا ويخسر حذرًا.</p>
+      <ul>
+        <li>تركّز الثروة يقلّص استقلالية المؤسسات الجمهورية حولها</li>
+        <li>المؤسسة المالية قد تكون أسرع طريق لبناء القوة — وأكثرها هشاشة عند تغيّر التحالفات</li>
+        <li>السؤال الذي يبقى: هل يُوجَّه رأس المال للتنمية أم لبناء الهيمنة؟ في حالة ميديتشي كان الاثنان متشابكين — وهذا هو الدرس الصعب</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINALE ============ -->
+<section id="finale" class="finale">
+  <div class="container container-narrow finale-inner reveal">
+    <h2>عندما يتغير شكل المال…<br><em>هل يتغير شكل المجتمع معه؟</em></h2>
+    <div class="finale-chain" aria-label="سلسلة الخلاصة">
+      <span class="fc">Money</span><span class="fc-arrow">→</span>
+      <span class="fc">Credit</span><span class="fc-arrow">→</span>
+      <span class="fc">Banking</span><span class="fc-arrow">→</span>
+      <span class="fc">Capital</span><span class="fc-arrow">→</span>
+      <span class="fc">Influence</span><span class="fc-arrow">→</span>
+      <span class="fc fc-last">Renaissance</span>
+    </div>
+    <p class="finale-note">هذه ليست معادلة سببية بسيطة، بل عدسة: طريقة لفهم كيف يمكن للمؤسسات المالية — عبر الائتمان وتخصيص رأس المال — أن تمتد آثارها إلى التجارة والسياسة والفن والعلم والمجتمع. لم تكن قصة ميديتشي قصة عائلة ثرية فقط؛ كانت عرضًا مبكرًا لفكرة أن شكل المال يصنع أشكالًا جديدة من القدرة الإنسانية.</p>
+    <a href="#sources" class="btn btn-gold">المصادر والمراجع</a>
+  </div>
+</section>
+
+<!-- ============ SOURCES ============ -->
+<section id="sources" class="section section-dark sources-section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">الشفافية المعرفية</p>
+      <h2>المصادر والمراجع</h2>
+      <p class="section-sub">اعتمد المشروع على أدبيات أكاديمية وكتب جامعية ومصادر أولية ومؤسسات بحثية. لم يُعتمد على ويكيبيديا كمصدر أساسي. الأرقام التاريخية كلها تقديرات يتفاوت حولها المؤرخون، والنماذج التفاعلية توضيحية بالكامل.</p>
+    </div>
+    <div class="sources-grid reveal">
+      <div class="src-group">
+        <h3>كتب أكاديمية محورية</h3>
+        <ul>
+          <li>Raymond de Roover, <em>The Rise and Decline of the Medici Bank, 1397–1494</em>, Harvard University Press, 1963.</li>
+          <li>Richard A. Goldthwaite, <em>The Economy of Renaissance Florence</em>, Johns Hopkins University Press, 2009.</li>
+          <li>Richard A. Goldthwaite, <em>Wealth and the Demand for Art in Italy, 1300–1600</em>, Johns Hopkins University Press, 1993.</li>
+          <li>John M. Najemy, <em>A History of Florence, 1200–1575</em>, Blackwell, 2006.</li>
+          <li>David Herlihy & Christiane Klapisch-Zuber, <em>Tuscans and Their Families: The Florentine Catasto of 1427</em>, Yale University Press, 1985.</li>
+          <li>Peter Spufford, <em>Handbook of Medieval Exchange</em>, Royal Historical Society, 1986.</li>
+          <li>Peter Spufford, <em>Power and Profit: The Merchant in Medieval Europe</em>, Thames & Hudson, 2002.</li>
+          <li>Fernand Braudel, <em>Civilization and Capitalism, 15th–18th Century</em>, Vol. I: The Structures of Everyday Life, 1979/1981.</li>
+          <li>Anthony Molho, <em>Marriage Alliance in Late Medieval Florence</em>, Harvard University Press, 1994.</li>
+          <li>Lisa Jardine, <em>Worldly Goods: A New History of the Renaissance</em>, Norton, 1996.</li>
+          <li>Carlo M. Cipolla, <em>Before the Industrial Revolution: European Society and Economy, 1000–1700</em>, 1976.</li>
+        </ul>
+      </div>
+      <div class="src-group">
+        <h3>دراسات محكمة (التاريخ الاقتصادي الكمي)</h3>
+        <ul>
+          <li>Robert C. Allen, “The Great Divergence in European Wages and Prices from the Middle Ages to the First World War”, <em>Explorations in Economic History</em> 38(4), 2001.</li>
+          <li>Şevket Pamuk, “The Black Death and the Origins of the ‘Great Divergence’ across Europe, 1300–1600”, <em>European Review of Economic History</em> 11(3), 2007.</li>
+          <li>Guido Alfani & Tommy E. Murphy, “Plague and Lethal Epidemics in the Italian Peninsula, 1340–1880”, <em>Annual Review of Economics</em> 9, 2017.</li>
+          <li>Gregory Clark, “Microbes and Markets: Was the Black Death an Economic Revolution?”, UC Davis working paper.</li>
+          <li>John H. Munro, “Before and After the Black Death: Money, Prices, and Wages in Fourteenth-Century England”, University of Toronto working paper UT-ECIPA-MUNRO-04-04.</li>
+        </ul>
+      </div>
+      <div class="src-group">
+        <h3>مصادر أولية وشبه أولية</h3>
+        <ul>
+          <li>Giovanni Villani, <em>Nuova Cronica</em> (نحو 1348) — أرقام فلورنسا قبل الوباء (تقديرات معاصر، تُقرأ بحذر).</li>
+          <li>Niccolò Machiavelli, <em>Il Principe</em> (1513، الإهداء للورنتسو دي بييرو دي ميديتشي) و<em>Istorie Fiorentine</em> (تكليف من الكاردينال جوليو دي ميديتشي ~1520).</li>
+          <li>Galileo Galilei, <em>Sidereus Nuncius</em>, Venice 1610 — الإهداء لكوزيمو الثاني وتسمية «النجوم الميديتشية».</li>
+          <li>Ascanio Condivi, <em>Vita di Michelangelo Buonarroti</em>, 1553 — دخول ميكيلانجيلو إلى بيت لورنتسو.</li>
+          <li>Anonimo Gaddiano/Magliabechiano (~1540) — عن شباب ليوناردو ومهمة 1482 إلى ميلانو.</li>
+          <li>Vespasiano da Bisticci, <em>Le Vite</em> — شهادات معاصرة عن كوزيمو.</li>
+          <li>سجلات الكاتاستو الفلورنسي 1427 (أرشيف الدولة، فلورنسا).</li>
+        </ul>
+      </div>
+      <div class="src-group">
+        <h3>مؤسسات ومتاحف</h3>
+        <ul>
+          <li>Gallerie degli Uffizi — الموقع الرسمي: تاريخ المبنى (فازاري 1560 كمكاتب إدارية)، تحوله لمعرض، وميثاق آنا ماريا لويزا 1737.</li>
+          <li>The Metropolitan Museum of Art — Heilbrunn Timeline of Art History: مقالات رعاية الفنون في فلورنسا.</li>
+          <li>The Medici Archive Project (medici.org) — قواعد وثائق العائلة.</li>
+          <li>The Galileo Project, Rice University — خط زمني موثق لتعيين غاليليو 1610.</li>
+          <li>Oxford Companion to Food (Alan Davidson) — عن أساطير تاريخ الجيلاتو وانعدام أساسها.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="src-note reveal">
+      <h3>ملاحظتان أخيرتان</h3>
+      <p>أولًا: صيغة «عرّابو النهضة» الشائعة صياغة تلفزيونية شعبية؛ الأدق أكاديميًا وصف ميديتشي بأنهم «من أبرز الرعاة والمؤثرين الاقتصاديين في النهضة الإيطالية» ضمن شبكة عوامل أوسع.</p>
+      <p>ثانيًا: قصة الجيلاتو وكاثرين دي ميديتشي (1533) أسطورة نشأت في القرن التاسع عشر؛ البحث الأرشيفي لم يجد طباخًا إيطاليًا واحدًا في خدمتها، وأوصاف الآيس كريم الأوروبي الموثقة تظهر بعد قرن من رحيلها عن فلورنسا.</p>
+      <p class="src-credit">مشروع من إعداد طالبة اقتصاد — العدسة: الاقتصاد المؤسسي، الائتمان، رأس المال، الحوافز، المخاطر، وتخصيص الموارد.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>المال في حركة · MONEY IN MOTION</strong> — Economic Visualization × Interactive History × Financial Network</p>
+    <div class="footer-author">
+      <p class="fa-name">إعداد: جود عبدالله العرجاني · <span dir="ltr">Joud Abdullah Al-Arjani</span></p>
+      <a href="https://www.linkedin.com/in/joud-al-arjani" target="_blank" rel="noopener" dir="ltr">linkedin.com/in/joud-al-arjani ↗</a>
+    </div>
+    <p class="foot-meta">دراسة الحالة: بنك ميديتشي 1397–1494 · الأرقام التاريخية موثقة المصادر والاحتمالات في النماذج التفاعلية تقديرات تعليمية</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/map.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/charts2.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/movemoney.js"></script>
+<script src="js/plaguechain.js"></script>
+<script src="js/influence.js"></script>
+<script src="js/sim-rounds.js"></script>
+<script src="js/sim-rounds2.js"></script>
+<script src="js/simulator.js"></script>
+<script src="js/counterfactual.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
